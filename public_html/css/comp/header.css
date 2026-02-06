@@ -1,0 +1,155 @@
+/* Шапка сайта */
+
+.header {
+    background: #53322b;
+    padding: 10px 0;
+}
+
+.header_block {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Левая часть */
+.header_left {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+/* Логотип */
+.logo {
+    font-size: 32px;
+    margin: 0;
+}
+
+.logo a {
+    color: #f5f5f5;
+    text-decoration: none;
+}
+
+.logo a:hover {
+    color: #ffd7ad;
+}
+
+/* Навигация */
+ul, ol {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.nav_spisok {
+    display: flex;
+    gap: 5px;
+}
+
+/* Кнопки навигации */
+.button_nav,
+.button_use {
+    padding: 15px 20px;
+    font-size: 18px;
+    color: #ffffff;
+    border-radius: 5px;
+}
+
+.button_nav:hover {
+    background-color: rgba(255, 255, 255, 0.15);
+    color: #ffd7ad;
+}
+
+.button_use {
+    background-color: #773d31;
+    font-weight: bold;
+}
+
+.button_use:hover {
+    background-color: #9c8177;
+}
+
+/* Правая часть */
+.header_right {
+    display: flex;
+    gap: 12px;
+}
+
+/* Телефоны - ПЕРВЫЙ для приоритета */
+@media (max-width: 500px) {
+    .logo {
+        font-size: 40px !important;
+    }
+    
+    .button_nav,
+    .button_use {
+        font-size: 24px !important;
+        padding: 16px 22px !important;
+    }
+}
+
+/* Планшеты */
+@media (min-width: 501px) and (max-width: 800px) {
+    .header_block {
+        flex-direction: column;
+        gap: 20px;
+    }
+    
+    .header_left {
+        flex-direction: column;
+        gap: 15px;
+        width: 100%;
+        text-align: center;
+    }
+    
+    .logo {
+        font-size: 38px;
+    }
+    
+    .nav_spisok {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 8px;
+    }
+    
+    .button_nav,
+    .button_use {
+        font-size: 22px;
+        padding: 14px 20px;
+    }
+    
+    .header_right {
+        width: 100%;
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+}
+
+/* Мобильные устройства - общие правила */
+@media (max-width: 800px) {
+    .header_block {
+        flex-direction: column;
+        gap: 20px;
+    }
+    
+    .header_left {
+        flex-direction: column;
+        gap: 15px;
+        width: 100%;
+        text-align: center;
+    }
+    
+    .nav_spisok {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 8px;
+    }
+    
+    .header_right {
+        width: 100%;
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+}
